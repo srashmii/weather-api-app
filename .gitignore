@@ -1,0 +1,8 @@
+API_KEY
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+.env
+.venv/
+venv/
